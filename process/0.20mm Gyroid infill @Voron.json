@@ -1,0 +1,16 @@
+{
+	"brim_type": "no_brim",
+	"from": "User",
+	"inherits": "0.20mm Standard @Voron",
+	"name": "0.20mm Gyroid infill @Voron",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": "0.20mm Gyroid infill @Voron",
+	"reduce_crossing_wall": "1",
+	"sparse_infill_pattern": "gyroid",
+	"version": "2.4.0.3"
+}

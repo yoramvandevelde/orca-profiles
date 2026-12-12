@@ -1,0 +1,19 @@
+{
+	"from": "User",
+	"inherits": "Voron 2.4 300 0.4 nozzle",
+	"machine_start_gcode": "PRINT_START BED=[bed_temperature_initial_layer_single] EXTRUDER=[nozzle_temperature_initial_layer]",
+	"name": "Voron 2.4 300 0.4 nozzle - yoram",
+	"nozzle_type": [
+		"brass"
+	],
+	"print_host": "https://voron.home.arpa",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Voron 2.4 300 0.4 nozzle - yoram",
+	"printhost_apikey": "5db3b5c356cd450d968afb0e2c83e070",
+	"version": "2.4.0.3"
+}

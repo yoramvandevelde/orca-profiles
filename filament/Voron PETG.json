@@ -1,0 +1,23 @@
+{
+	"compatible_printers": [
+		"Voron 2.4 300 0.4 nozzle"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_settings_id": [
+		"Voron PETG"
+	],
+	"from": "User",
+	"inherits": "Generic PETG @System",
+	"name": "Voron PETG",
+	"overhang_fan_threshold": [
+		"25%"
+	],
+	"version": "2.4.0.26"
+}

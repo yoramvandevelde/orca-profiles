@@ -1,0 +1,23 @@
+{
+	"from": "User",
+	"inherits": "Voron 2.4 300 0.4 nozzle",
+	"machine_start_gcode": "PRINT_START BED=[bed_temperature_initial_layer_single] EXTRUDER=[nozzle_temperature_initial_layer] MATERIAL=[filament_type] CHAMBER=[chamber_minimal_temperature]",
+	"name": "Voron 2.4 300 0.4 SiC nozzle - yoram",
+	"nozzle_type": [
+		"tungsten_carbide"
+	],
+	"print_host": "https://voron.home.arpa",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Voron 2.4 300 0.4 SiC nozzle - yoram",
+	"printhost_apikey": "4b64f8f752a24722a039e8ea5a968a1e",
+	"retract_lift_enforce": [
+		"Top Only"
+	],
+	"support_chamber_temp_control": "0",
+	"version": "2.4.0.3"
+}

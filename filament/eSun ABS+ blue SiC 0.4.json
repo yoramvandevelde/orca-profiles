@@ -1,0 +1,166 @@
+{
+	"activate_chamber_temp_control": [
+		"1"
+	],
+	"chamber_minimal_temperature": [
+		"37"
+	],
+	"chamber_temperature": [
+		"50"
+	],
+	"compatible_printers": [
+		"Voron 2.4 300 0.4 nozzle"
+	],
+	"default_filament_colour": [
+		"#4F4F4F"
+	],
+	"enable_pressure_advance": [
+		"1",
+		"1",
+		"0",
+		"0",
+		"0",
+		"0"
+	],
+	"fan_max_speed": [
+		"30",
+		"30",
+		"100",
+		"100",
+		"100",
+		"100"
+	],
+	"fan_min_speed": [
+		"10",
+		"10",
+		"20",
+		"20",
+		"20",
+		"20"
+	],
+	"filament_end_gcode": [
+		"; filament end gcode\nSET_GCODE_OFFSET Z=0"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"0.96",
+		"0.96",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_max_volumetric_speed": [
+		"27",
+		"21",
+		"200",
+		"200",
+		"200",
+		"200"
+	],
+	"filament_notes": [
+		"2025-11-21 brass nozzle\n\nflow: vase-wand 0.50 @ 0.45 → 0.90 (pass2 gave 0.83)\nPA pattern 2026-11-21: 0.045 (window ~0.03-0.06)\n"
+	],
+	"filament_retract_when_changing_layer": [
+		"0",
+		"0",
+		"0",
+		"0",
+		"0",
+		"0"
+	],
+	"filament_retraction_length": [
+		"0.5",
+		"0.5",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_settings_id": [
+		"eSun ABS+ blue SiC 0.4"
+	],
+	"filament_shrink": [
+		"99.2%"
+	],
+	"filament_start_gcode": [
+		"; Filament gcode\nSET_GCODE_OFFSET Z_ADJUST=-0.04 MOVE=1\nSET_FAN_SPEED FAN=nevermore SPEED=1"
+	],
+	"filament_type": [
+		"ABS"
+	],
+	"filament_vendor": [
+		"eSun"
+	],
+	"filament_wipe": [
+		"0",
+		"0",
+		"0",
+		"0",
+		"0",
+		"0"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"110"
+	],
+	"hot_plate_temp_initial_layer": [
+		"110"
+	],
+	"inherits": "Generic PETG @System",
+	"name": "eSun ABS+ blue SiC 0.4",
+	"nozzle_temperature": [
+		"250",
+		"270",
+		"270",
+		"270",
+		"270",
+		"270"
+	],
+	"nozzle_temperature_initial_layer": [
+		"250",
+		"270",
+		"270",
+		"270",
+		"270",
+		"270"
+	],
+	"nozzle_temperature_range_high": [
+		"255",
+		"255",
+		"260",
+		"260",
+		"260",
+		"260"
+	],
+	"nozzle_temperature_range_low": [
+		"245",
+		"245",
+		"220",
+		"220",
+		"220",
+		"220"
+	],
+	"overhang_fan_speed": [
+		"80"
+	],
+	"overhang_fan_threshold": [
+		"25%"
+	],
+	"pressure_advance": [
+		"0.025",
+		"0.025",
+		"0.02",
+		"0.02",
+		"0.02",
+		"0.02"
+	],
+	"version": "2.4.0.26"
+}
